@@ -1,8 +1,8 @@
-#include <LiquidCrystal.h> //libreria LCD
-#include <Keypad.h> //libreria Teclado
+#include <LiquidCrystal.h> //LCD library
+#include <Keypad.h> //keypad library
 #include <SoftwareSerial.h>
 
-// Constantes
+// Constants
 const int Buzzer=7;
 const int Relay=6;
 
